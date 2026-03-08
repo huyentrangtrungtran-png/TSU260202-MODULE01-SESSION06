@@ -1,0 +1,220 @@
+body {
+    margin: 0;
+}
+
+.navbar {
+    background-color: #4baf51;
+    height: 70px;
+    position: relative;
+    color: white;
+}
+
+.logo {
+    position: absolute;
+    left: 40px;
+    top: 25px;
+}
+
+.menu {
+    position: absolute;
+    right: 40px;
+    top: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+}
+
+.hero {
+    background-color: #f4f4f4;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.btnstarted {
+    padding: 10px 18px;
+    background-color: #4baf51;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+
+.feature-container {
+    text-align: center;
+    margin: 20px 0px;
+}
+
+.feature {
+    display: inline-block;
+    padding: 12px 0;
+    background-color: #ccc;
+    width: 32%;
+    border-radius: 10px;
+}
+
+.footer-container {
+    text-align: center;
+    position: relative;
+}
+
+.footer {
+    background-color: #333333;
+    height: 20px;
+    color: white;
+    padding: 5px;
+}
+
+.navbargt {
+    background-color: #007cff;
+    height: 130px;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+
+.menugt a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.herogt {
+    text-align: center;
+    padding: 150px;
+    background-color: white;
+    height: 10px;
+}
+
+.herogt p {
+    padding: 80px;
+    position: absolute;
+    left: 31%;
+    top: 140px;
+}
+
+.herogt img {
+    position: absolute;
+    height: 80px;
+    width: 80px;
+    left: 30%;
+    top: 200px;
+    border-radius: 50%;
+}
+
+.footer-containergt {
+    text-align: center;
+    position: relative
+}
+
+.footer-containergt p {
+    background-color: #f1f1f1;
+    padding: 20px;
+    height: 40px;
+}
+
+.dangky {
+    height: 400px;
+    width: 400px;
+    position: relative;
+    background-color: #f8f9fa;
+    margin: 60px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+.dangky h1 {
+    text-align: center;
+}
+
+.btndangky {
+    padding: 5px 130px;
+    background-color: #007cff;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    position: relative;
+    top: 20px;
+}
+
+.dangky input {
+    display: block;
+    width: 300px;
+    height: 14px;
+    right: 5px;
+    padding: 10px 0;
+}
+
+
+/* code canhan*/
+
+.navbarcanhan {
+    background-color: #282c34;
+    height: 70px;
+    position: relative;
+    color: white;
+    margin: 0px;
+}
+
+.herocanhan {
+    background-color: #f0f0f0;
+    padding: 100px;
+}
+
+.herocanhan img {
+    position: absolute;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    top: 120px;
+    left: 15px;
+}
+
+.herocanhan p {
+    position: absolute;
+    top: 140px;
+    left: 100px;
+}
+
+.featureDuAn-container {
+    background-color: white;
+    padding: 40px;
+    text-align: center;
+    color: white;
+    margin: 0px;
+}
+
+.featureDuAn {
+    display: inline-block;
+    padding: 12px 0;
+    background-color: #282c34;
+    width: 24%;
+    border-radius: 10px;
+}
+
+.featureDuAn-container label {
+    display: block;
+    color: black;
+    text-align: left;
+    margin-left: 12px;
+}
+
+.navbablog {
+    background-color: #4baf51;
+    color: white;
+    text-align: center;
+    margin: 0px;
+    padding: 15px;
+}
+
+.navbablog a {
+    color: #316cd2;
+    margin: 8px;
+}
+
+.paerent childchuyenmuc {
+    width: 300px;
+    height: 300px;
+    background-color: #007cff;
+}
